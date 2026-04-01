@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "id": "nowcoder_huawei_oj",
+      "name": "Nowcoder Huawei OJ",
+      "trust_tier": "high",
+      "url": "https://www.nowcoder.com/exam/oj/ta?tpId=37",
+      "notes": "Public Huawei machine-test collection. The page currently exposes 183 problems, ACM mode, with per-problem tags and difficulty."
+    },
+    {
+      "id": "waylau_nowcoder_exam_oj",
+      "name": "waylau/nowcoder-exam-oj",
+      "trust_tier": "medium",
+      "url": "https://github.com/waylau/nowcoder-exam-oj",
+      "notes": "Public GitHub mirror with Nowcoder Huawei HJ problem solutions. Useful as a secondary index and for cross-checking problem ids."
+    },
+    {
+      "id": "datawhale_huawei_od_python",
+      "name": "datawhalechina/huawei-od-python",
+      "trust_tier": "medium",
+      "url": "https://github.com/datawhalechina/huawei-od-python",
+      "notes": "Public curated Huawei OD practice repository focused on Python. Good as a topic supplement, but it is not an official source."
+    }
+  ]
+}

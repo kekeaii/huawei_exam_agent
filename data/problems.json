@@ -1,0 +1,301 @@
+{
+  "problems": [
+    {
+      "id": "HJ1",
+      "title": "String Last Word Length",
+      "difficulty": "easy",
+      "topics": ["string", "simulation"],
+      "source_key": "nowcoder_huawei_oj",
+      "source_name": "Nowcoder Huawei OJ",
+      "source_url": "https://www.nowcoder.com/practice/8c949ea5f36f422594b306a2300315da?tpId=37&tqId=21224",
+      "local_tests_available": true,
+      "time_limit_seconds": 2.0,
+      "note": "Huawei HJ entry problem. Good for warming up ACM input parsing.",
+      "prompt": "给定一行英文句子，输出最后一个单词的长度。单词之间用空格分隔。",
+      "input_format": "输入一行字符串，可能包含空格。",
+      "output_format": "输出最后一个单词的长度。",
+      "constraints": "重点检查 split、结尾空格、只有一个单词时的处理。",
+      "examples": [
+        {
+          "input": "hello nowcoder",
+          "output": "8",
+          "explanation": "最后一个单词是 nowcoder。"
+        }
+      ],
+      "starter_code": {
+        "python": "import sys\n\ntext = sys.stdin.read()\n# TODO: print the answer\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    string s;\n    getline(cin, s);\n    // TODO: print the answer\n    return 0;\n}\n"
+      }
+    },
+    {
+      "id": "HJ2",
+      "title": "Count Character Occurrences",
+      "difficulty": "easy",
+      "topics": ["string", "hash"],
+      "source_key": "nowcoder_huawei_oj",
+      "source_name": "Nowcoder Huawei OJ",
+      "source_url": "https://www.nowcoder.com/practice/a35ce98431874e3a820dbe4b2d0508b1?tpId=37&tqId=21225",
+      "local_tests_available": true,
+      "time_limit_seconds": 2.0,
+      "note": "Classic case-insensitive counting. Stable for checking I/O discipline.",
+      "prompt": "输入一个字符串和一个字符，统计该字符在字符串中出现的次数，不区分大小写。",
+      "input_format": "第一行是字符串，第二行是单个字符。",
+      "output_format": "输出出现次数。",
+      "constraints": "统一转小写或大写后再统计。",
+      "examples": [
+        {
+          "input": "ABCabc\nA",
+          "output": "2",
+          "explanation": "A 和 a 都计入。"
+        }
+      ],
+      "starter_code": {
+        "python": "import sys\n\nlines = sys.stdin.read().splitlines()\n# TODO: print the answer\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    string s, c;\n    getline(cin, s);\n    getline(cin, c);\n    // TODO: print the answer\n    return 0;\n}\n"
+      }
+    },
+    {
+      "id": "HJ3",
+      "title": "Random Numbers Deduplicate and Sort",
+      "difficulty": "easy",
+      "topics": ["hash", "sorting", "simulation"],
+      "source_key": "nowcoder_huawei_oj",
+      "source_name": "Nowcoder Huawei OJ",
+      "source_url": "https://www.nowcoder.com/exam/oj/ta?tpId=37",
+      "local_tests_available": true,
+      "time_limit_seconds": 2.0,
+      "note": "Very common Huawei-style batching input question.",
+      "prompt": "输入若干个整数，去重后按升序输出。",
+      "input_format": "第一行是数量 n，之后 n 行每行一个整数。",
+      "output_format": "输出去重并排序后的结果，每行一个整数。",
+      "constraints": "考查集合去重与排序，以及多行输入处理。",
+      "examples": [
+        {
+          "input": "3\n2\n2\n1",
+          "output": "1\n2",
+          "explanation": "2 重复，保留一次。"
+        }
+      ],
+      "starter_code": {
+        "python": "import sys\n\nnums = sys.stdin.read().split()\n# TODO: print the answer\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    // TODO: print the answer\n    return 0;\n}\n"
+      }
+    },
+    {
+      "id": "HJ5",
+      "title": "Hexadecimal to Decimal",
+      "difficulty": "easy",
+      "topics": ["string", "math"],
+      "source_key": "nowcoder_huawei_oj",
+      "source_name": "Nowcoder Huawei OJ",
+      "source_url": "https://www.nowcoder.com/exam/oj/ta?tpId=37",
+      "local_tests_available": true,
+      "time_limit_seconds": 2.0,
+      "note": "Checks parsing robustness more than algorithm depth.",
+      "prompt": "输入一个十六进制字符串，输出其对应的十进制整数。",
+      "input_format": "输入形如 0xAA 的字符串。",
+      "output_format": "输出对应的十进制值。",
+      "constraints": "注意前缀 0x，以及数字和字母的转换。",
+      "examples": [
+        {
+          "input": "0xAA",
+          "output": "170",
+          "explanation": "A 对应 10。"
+        }
+      ],
+      "starter_code": {
+        "python": "import sys\n\ntext = sys.stdin.read().strip()\n# TODO: print the answer\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    string s;\n    cin >> s;\n    // TODO: print the answer\n    return 0;\n}\n"
+      }
+    },
+    {
+      "id": "HJ8",
+      "title": "Merge Table Records",
+      "difficulty": "easy",
+      "topics": ["hash", "sorting"],
+      "source_key": "nowcoder_huawei_oj",
+      "source_name": "Nowcoder Huawei OJ",
+      "source_url": "https://www.nowcoder.com/exam/oj/ta?tpId=37",
+      "local_tests_available": true,
+      "time_limit_seconds": 2.0,
+      "note": "Representative map accumulation plus ordered output.",
+      "prompt": "输入若干条索引和值，把相同索引的值累加，再按索引升序输出。",
+      "input_format": "第一行是记录数 n，之后 n 行每行两个整数 key value。",
+      "output_format": "每行输出 key 和聚合后的 value。",
+      "constraints": "同一个 key 可能重复出现，输出必须按 key 排序。",
+      "examples": [
+        {
+          "input": "4\n0 1\n0 2\n1 2\n3 4",
+          "output": "0 3\n1 2\n3 4",
+          "explanation": "key 为 0 的两条记录合并。"
+        }
+      ],
+      "starter_code": {
+        "python": "import sys\n\nparts = sys.stdin.read().split()\n# TODO: print the answer\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int n;\n    cin >> n;\n    // TODO: print the answer\n    return 0;\n}\n"
+      }
+    },
+    {
+      "id": "HJ24",
+      "title": "Choir Formation",
+      "difficulty": "medium",
+      "topics": ["dp", "greedy"],
+      "source_key": "nowcoder_huawei_oj",
+      "source_name": "Nowcoder Huawei OJ",
+      "source_url": "https://www.nowcoder.com/exam/oj/ta?tpId=37",
+      "local_tests_available": false,
+      "time_limit_seconds": 2.0,
+      "note": "High-frequency DP pattern for Huawei written tests.",
+      "prompt": "给定一组学生身高，求最少移除多少人，使剩下的队形先严格递增再严格递减。",
+      "input_format": "第一行是人数 n，第二行是 n 个身高。",
+      "output_format": "输出最少需要移除的人数。",
+      "constraints": "典型 LIS + LDS 组合题。",
+      "examples": [
+        {
+          "input": "8\n186 186 150 200 160 130 197 200",
+          "output": "4",
+          "explanation": "保留一个合法合唱队形即可。"
+        }
+      ],
+      "starter_code": {
+        "python": "import sys\n\n# TODO: solve with DP / LIS\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    // TODO: solve with DP / LIS\n    return 0;\n}\n"
+      }
+    },
+    {
+      "id": "HJ32",
+      "title": "Password Intercept",
+      "difficulty": "medium",
+      "topics": ["dp", "string"],
+      "source_key": "nowcoder_huawei_oj",
+      "source_name": "Nowcoder Huawei OJ",
+      "source_url": "https://www.nowcoder.com/exam/oj/ta?tpId=37",
+      "local_tests_available": false,
+      "time_limit_seconds": 2.0,
+      "note": "Typical center expansion / DP palindrome problem.",
+      "prompt": "给定字符串，输出其中最长回文子串的长度。",
+      "input_format": "输入一个字符串。",
+      "output_format": "输出最长回文子串长度。",
+      "constraints": "可用中心扩展或 DP。",
+      "examples": [
+        {
+          "input": "ABBA",
+          "output": "4",
+          "explanation": "整个字符串本身是回文。"
+        }
+      ],
+      "starter_code": {
+        "python": "import sys\n\ns = sys.stdin.read().strip()\n# TODO: print the answer\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    string s;\n    cin >> s;\n    // TODO: print the answer\n    return 0;\n}\n"
+      }
+    },
+    {
+      "id": "HJ45",
+      "title": "Name Beauty",
+      "difficulty": "easy",
+      "topics": ["greedy", "hash", "sorting"],
+      "source_key": "nowcoder_huawei_oj",
+      "source_name": "Nowcoder Huawei OJ",
+      "source_url": "https://www.nowcoder.com/practice/02cb8d3597cf416d9f6ae1b9ddc4fde3?tpId=37&tqId=21268",
+      "local_tests_available": true,
+      "time_limit_seconds": 2.0,
+      "note": "High-frequency greedy counting question.",
+      "prompt": "对每个名字统计字母频次，把 26 到 1 的美丽值按频次从高到低分配，输出最大总美丽值。",
+      "input_format": "第一行是测试组数 T，之后每行一个名字。",
+      "output_format": "每组输出一行最大美丽值。",
+      "constraints": "只统计字母字符，频次高的先分配更高权值。",
+      "examples": [
+        {
+          "input": "1\nabbccc",
+          "output": "152",
+          "explanation": "c 次数最多，获得最高美丽值。"
+        }
+      ],
+      "starter_code": {
+        "python": "import sys\n\nlines = sys.stdin.read().splitlines()\n# TODO: print the answer\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    int t;\n    cin >> t;\n    cin.ignore();\n    // TODO: print the answer\n    return 0;\n}\n"
+      }
+    },
+    {
+      "id": "HJ50",
+      "title": "Arithmetic Expression Evaluation",
+      "difficulty": "medium",
+      "topics": ["stack", "simulation"],
+      "source_key": "nowcoder_huawei_oj",
+      "source_name": "Nowcoder Huawei OJ",
+      "source_url": "https://www.nowcoder.com/practice/5d2a42f7e0b67e54053628d2e1f9f2c3?tpId=37&tqId=21273",
+      "local_tests_available": true,
+      "time_limit_seconds": 2.0,
+      "note": "Good stability test for parser implementation under time pressure.",
+      "prompt": "实现算术表达式求值，支持加减乘除和三种括号。",
+      "input_format": "输入一行表达式字符串。",
+      "output_format": "输出表达式的值。",
+      "constraints": "需要正确处理优先级、括号和负数。",
+      "examples": [
+        {
+          "input": "400+5",
+          "output": "405",
+          "explanation": "基础加法。"
+        }
+      ],
+      "starter_code": {
+        "python": "import sys\n\nexpr = sys.stdin.read().strip()\n# TODO: parse and evaluate\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    string expr;\n    getline(cin, expr);\n    // TODO: parse and evaluate\n    return 0;\n}\n"
+      }
+    },
+    {
+      "id": "OD_FS_001",
+      "title": "Maze Reachability Style Set",
+      "difficulty": "medium",
+      "topics": ["dfs", "bfs", "graph"],
+      "source_key": "datawhale_huawei_od_python",
+      "source_name": "datawhalechina/huawei-od-python",
+      "source_url": "https://github.com/datawhalechina/huawei-od-python",
+      "local_tests_available": false,
+      "time_limit_seconds": 2.0,
+      "note": "Huawei OD-style graph traversal bucket. Use as topic-focused supplement.",
+      "prompt": "网格中包含起点、终点和障碍物，问能否到达或最短步数。",
+      "input_format": "按题型变体给出网格和起终点。",
+      "output_format": "输出可达性或最短步数。",
+      "constraints": "优先准备 BFS 模板，必要时配合 visited。",
+      "examples": [
+        {
+          "input": "3 3\nS..\n.#.\n..T",
+          "output": "4",
+          "explanation": "一条最短路径长度为 4。"
+        }
+      ],
+      "starter_code": {
+        "python": "from collections import deque\n\n# TODO: BFS / DFS template\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    // TODO: BFS / DFS template\n    return 0;\n}\n"
+      }
+    },
+    {
+      "id": "OD_BS_001",
+      "title": "Capacity Binary Search Style Set",
+      "difficulty": "medium",
+      "topics": ["binary-search", "greedy"],
+      "source_key": "datawhale_huawei_od_python",
+      "source_name": "datawhalechina/huawei-od-python",
+      "source_url": "https://github.com/datawhalechina/huawei-od-python",
+      "local_tests_available": false,
+      "time_limit_seconds": 2.0,
+      "note": "Huawei OD often hides answer-space binary search behind scheduling or allocation wording.",
+      "prompt": "在运力、速度、容量或最小最大值问题里，二分答案并写可行性检查。",
+      "input_format": "按具体题型给定数组、限制和目标。",
+      "output_format": "输出满足条件的最优值。",
+      "constraints": "先证明 check 单调，再写边界。",
+      "examples": [
+        {
+          "input": "weights=[1,2,3,4,5], days=3",
+          "output": "6",
+          "explanation": "容量 6 是满足 3 天送完的最小值。"
+        }
+      ],
+      "starter_code": {
+        "python": "# TODO: binary search on answer + check()\n",
+        "cpp": "#include <bits/stdc++.h>\nusing namespace std;\n\nint main() {\n    // TODO: binary search on answer + check()\n    return 0;\n}\n"
+      }
+    }
+  ]
+}

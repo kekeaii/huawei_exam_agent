@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Huawei Exam Agent</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <p class="eyebrow">Huawei OJ Agent</p>
+          <h1>笔试训练台</h1>
+        </div>
+        <div class="filters">
+          <select id="difficultyFilter">
+            <option value="">全部难度</option>
+            <option value="easy">easy</option>
+            <option value="medium">medium</option>
+            <option value="hard">hard</option>
+          </select>
+          <button id="refreshProblems">刷新题单</button>
+          <button id="randomChallenge" class="secondary">随机 3 题</button>
+        </div>
+        <div id="problemList" class="problem-list"></div>
+      </aside>
+
+      <main class="main">
+        <section class="problem-panel card">
+          <div class="panel-header">
+            <div>
+              <p id="problemMeta" class="meta">请选择一道题</p>
+              <h2 id="problemTitle">Huawei Exam Agent</h2>
+            </div>
+            <a id="sourceLink" class="source-link" target="_blank" rel="noreferrer">牛客来源</a>
+          </div>
+          <div id="problemBody" class="problem-body"></div>
+        </section>
+
+        <section class="workspace">
+          <div class="editor card">
+            <div class="panel-header">
+              <h3>代码区</h3>
+              <div class="row">
+                <select id="languageSelect">
+                  <option value="python">Python</option>
+                  <option value="cpp">C++</option>
+                </select>
+                <button id="submitButton">LLM 判题</button>
+              </div>
+            </div>
+            <textarea id="codeEditor" spellcheck="false"></textarea>
+            <div id="judgeResult" class="judge-result empty">提交后显示判题与讲评</div>
+          </div>
+
+          <div class="chat card">
+            <div class="panel-header">
+              <h3>Agent Chat</h3>
+              <button id="clearChat" class="secondary">清空</button>
+            </div>
+            <div id="chatMessages" class="chat-messages"></div>
+            <div class="chat-input">
+              <textarea id="chatInput" placeholder="问 agent：这段代码哪儿不稳？"></textarea>
+              <button id="sendChat">发送</button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

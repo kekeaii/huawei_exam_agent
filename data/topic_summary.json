@@ -1,0 +1,100 @@
+{
+  "topics": {
+    "dfs": {
+      "short": "Use recursive or explicit-stack traversal when the state graph is sparse and path expansion is natural.",
+      "when_to_use": [
+        "Connectivity, flood fill, maze search, subset enumeration.",
+        "Problems where writing the transition is easier than maintaining a queue."
+      ],
+      "mistakes": [
+        "Missing visited marking timing and revisiting nodes.",
+        "Recursive depth overflow on large grids without fallback."
+      ],
+      "focus": [
+        "Huawei wording often hides grid traversal under logistics or layout stories.",
+        "Stable template output matters more than clever pruning."
+      ]
+    },
+    "bfs": {
+      "short": "Prefer BFS for shortest-step problems on unweighted graphs or layered state transitions.",
+      "when_to_use": [
+        "Minimum operations, minimum steps, shortest path in grids.",
+        "Multi-source diffusion style problems."
+      ],
+      "mistakes": [
+        "Pushing duplicates into the queue because visited is marked too late.",
+        "Mixing weighted edges with plain BFS."
+      ],
+      "focus": [
+        "Huawei OD frequently packages BFS as scheduling or propagation."
+      ]
+    },
+    "dp": {
+      "short": "Most Huawei medium questions use compact one-dimensional or interval-style DP, not exotic states.",
+      "when_to_use": [
+        "Sequence optimization, palindrome, LIS/LDS, backpack variants.",
+        "Questions asking for optimal count, max value, or minimum removals."
+      ],
+      "mistakes": [
+        "State definition is vague, so transitions drift mid-implementation.",
+        "Initialization and boundary conditions are wrong under time pressure."
+      ],
+      "focus": [
+        "Choir formation, shopping list, palindrome interception are recurring training themes.",
+        "Pre-write state meaning before coding. That cuts WA rate."
+      ]
+    },
+    "greedy": {
+      "short": "Greedy appears often in counting, interval ordering, and assignment questions with a clear exchange argument.",
+      "when_to_use": [
+        "Character value assignment, interval selection, local best choices with monotonic structure."
+      ],
+      "mistakes": [
+        "No proof intuition, leading to false greedy choices.",
+        "Sorting key chosen incorrectly."
+      ],
+      "focus": [
+        "Many easy Huawei questions are fake-hash or fake-greedy: sort counts, then assign values."
+      ]
+    },
+    "binary-search": {
+      "short": "Huawei OD likes answer-space binary search when the check function is monotonic.",
+      "when_to_use": [
+        "Capacity, minimum speed, maximum feasible threshold, partition count."
+      ],
+      "mistakes": [
+        "Binary searching the raw array when the answer is not an index.",
+        "Check function is not truly monotonic."
+      ],
+      "focus": [
+        "Write the feasibility check first. Then wrap binary search around it."
+      ]
+    },
+    "string": {
+      "short": "String simulation is the highest-frequency entry area and the easiest place to lose points on I/O details.",
+      "when_to_use": [
+        "Parsing, counting, de-duplication, palindrome, tokenization."
+      ],
+      "mistakes": [
+        "Ignoring case rules, trailing spaces, or multi-line input format.",
+        "Using overcomplicated logic for simple scans."
+      ],
+      "focus": [
+        "First AC stability comes from string and simulation discipline."
+      ]
+    },
+    "simulation": {
+      "short": "Simulation is where Huawei tests output stability, bracket handling, parser discipline, and edge coverage.",
+      "when_to_use": [
+        "Expression evaluation, protocol parsing, custom ordering, rule execution."
+      ],
+      "mistakes": [
+        "Rushing into coding before listing edge cases.",
+        "Forgetting mixed bracket or operator precedence rules."
+      ],
+      "focus": [
+        "Build a repeatable template for stack-based parsing."
+      ]
+    }
+  }
+}
